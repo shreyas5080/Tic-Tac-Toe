@@ -26,12 +26,6 @@ The AI always plays optimally — making it impossible for the player to win (on
 
 ---
 
-## 📸 Demo
-
-*(Add screenshot or GIF here)*
-
----
-
 ## 🎯 How to Play
 
 - You play as **X**
